@@ -1,42 +1,35 @@
-# xbemu compatibility
+# xbemu's compatibility database
 
-Reports of what Xbox titles do on [xbemu](https://github.com/emuforge/xbemu),
-made by its users' compatibility labs, and the settings of the site made
-from them, <https://compatibility.xbemu.org>.
+What Xbox titles do on [xbemu](https://github.com/emuforge/xbemu), shown on
+[emuforge.org](https://emuforge.org/emulators/xbemu/). How it fits with the
+other repositories is in
+[forge](https://github.com/emuforge/forge#how-it-fits-together), which has
+the formats.
 
-| Path | What |
+| File | What |
 |---|---|
-| `reports/<title id>/*.json` | one report each: a title, a build, a kind of host |
-| `site.json` | what the site says of the emulator |
+| `emulator.json` | the emulator |
+| `titles.json` | what titles are called, sorted by id, one a line |
+| `results/<batch>.json` | what one build did on one host. A batch is never edited: a newer one replaces what is shown |
 
-The lab, the report format and the site's generator are in the xbemu
-repository (`apps/xbemu-lab` and `crates/forge-lab`), so what the lab writes
-and what the site accepts are the same code.
+Pictures are not in git. Each batch names a tar in a
+[release](https://github.com/emuforge/xbemu-compatibility/releases) here, and
+the newest pictures of each title are on this repository's Pages.
 
-## Sending reports
+## Changing it
 
-You need your own backups of discs you own. An AI agent is optional:
-unattended sweeps use none.
+Everything goes through a pull request, from a person or an agent, and a
+maintainer merges it. The check on the pull request reads the files and runs
+nothing.
 
-1. Build the lab from a commit that is in the xbemu repository, with no
-   local changes. The
-   [lab's guide](https://github.com/emuforge/xbemu/tree/main/apps/xbemu-lab)
-   has the commands. An agent that reads skills finds one in the checkout
-   (`compat-lab`).
-2. Run titles: `xbemu-lab sweep` for a collection, `xbemu-lab serve` to
-   drive one.
-3. In a checkout of your fork of this repository, run
-   `xbemu-lab export reports`.
-4. Read the new files, then open a pull request with them and nothing else.
+- **Results:** [the lab's guide](https://github.com/emuforge/xbemu/tree/main/apps/xbemu-lab)
+  says how to run titles and publish what `xbemu-lab pack` wrote. Look at
+  the pictures first. They are published when the pull request is merged.
+- **Names:** correct a title's name in `titles.json`. What else it is called
+  goes in `aliases`, which the search uses. `"pictures": false` is for
+  titles for adults.
+- **A title that breaks:** open an issue in
+  [xbemu](https://github.com/emuforge/xbemu/issues).
 
-Never send game data, savestates, pictures, logs or the lab's own folder.
-
-## What a report claims
-
-A stage needs its evidence, and a report without it is refused. An
-unattended run never says more than `picture`. `responds` needs a
-measurement that input changes what the title shows. `in-game` also needs an
-agent or a person who saw the game, and `playable` a person who played it.
-
-A valid report is well formed and has the evidence its stage needs. It is
-still its sender's word: nobody runs the title again to check it.
+An unattended run never says more than that a title shows a picture. Never
+send game data, savestates or logs.

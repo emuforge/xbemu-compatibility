@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "xbemu",
+  "system": "xbox",
+  "system_name": "Xbox",
+  "about": "An original Xbox emulator in Rust. It runs games and homebrew straight from a disc image, with no BIOS.",
+  "source": "emuforge/xbemu",
+  "docs": "/xbemu/",
+  "media": "/xbemu-compatibility/"
+}

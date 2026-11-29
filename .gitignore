@@ -1,10 +1,11 @@
-# Reports, the site's settings and its documentation are all that belongs
-# here. Never game data, savestates, pictures or a lab's own files.
+# The database's text and nothing else. Never game data, savestates, logs or
+# pictures: those shown are in releases.
 *
 !*/
 !/.gitignore
 !/README.md
-!/site.json
+!/emulator.json
+!/titles.json
+!/results/.gitkeep
+!/results/*.json
 !/.github/**
-!/reports/.gitkeep
-!/reports/**/*.json
