@@ -1,0 +1,10 @@
+# Reports, the site's settings and its documentation are all that belongs
+# here. Never game data, savestates, pictures or a lab's own files.
+*
+!*/
+!/.gitignore
+!/README.md
+!/site.json
+!/.github/**
+!/reports/.gitkeep
+!/reports/**/*.json

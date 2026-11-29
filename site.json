@@ -1,0 +1,8 @@
+{
+  "emulator": "xbemu",
+  "system": "Xbox",
+  "home": "https://www.xbemu.org",
+  "docs": "https://docs.xbemu.org",
+  "source": "https://github.com/emuforge/xbemu",
+  "hub": "https://emuforge.org"
+}
