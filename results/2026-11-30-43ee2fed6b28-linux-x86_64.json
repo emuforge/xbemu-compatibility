@@ -1,4 +1,4 @@
-{"commit":"43ee2fed6b28","date":"2026-11-30","emulator":"xbemu","host":{"arch":"x86_64","cpu":"AMD Ryzen 9 5950X 16-Core Processor","gpu":"8086:56a1","os":"linux"},"id":"2026-11-30-43ee2fed6b28-linux-x86_64","media":{"bytes":100627968,"sha256":"a52b2e98a5ebbdf3c2b3fb37f7d9bb4b4602818106ec52965a014830355f5788","url":"https://github.com/emuforge/xbemu-compatibility/releases/download/2026-11-30-43ee2fed6b28-linux-x86_64/2026-11-30-43ee2fed6b28-linux-x86_64.tar"},"runs":[
+{"schema":2,"id":"2026-11-30-43ee2fed6b28-linux-x86_64","date":"2026-11-30","time":"01:40:18","emulator":"xbemu","commit":"43ee2fed6b28","host":{"os":"linux","arch":"x86_64","cpu":"AMD Ryzen 9 5950X 16-Core Processor","gpu":"8086:56a1"},"media":{"url":"https://github.com/emuforge/xbemu-compatibility/releases/download/2026-11-30-43ee2fed6b28-linux-x86_64/2026-11-30-43ee2fed6b28-linux-x86_64.tar","sha256":"a52b2e98a5ebbdf3c2b3fb37f7d9bb4b4602818106ec52965a014830355f5788","bytes":100627968},"runs":[
 {"title":"43430009","release":"1-401029bc","backend":"kvm","method":"unattended","stage":"picture","outcome":"running","seconds":46.5,"first_picture":1.6,"scenes":2,"pictures":2},
 {"title":"4541000e","release":"1-3db4889c","backend":"kvm","method":"unattended","stage":"picture","outcome":"running","seconds":46.5,"first_picture":1.6,"scenes":15,"pictures":2},
 {"title":"45410043","release":"1-3fbbc48f","backend":"kvm","method":"unattended","stage":"picture","outcome":"running","seconds":45.2,"first_picture":1.5,"scenes":10,"pictures":2},
@@ -848,4 +848,4 @@
 {"title":"504c0001","release":"5-3db06c06","backend":"kvm","method":"unattended","stage":"picture","outcome":"running","seconds":45.9,"first_picture":1.5,"scenes":12,"pictures":2},
 {"title":"53450003","release":"4-3d64031f","backend":"kvm","method":"unattended","stage":"picture","outcome":"running","seconds":46.0,"first_picture":1.5,"scenes":14,"pictures":2},
 {"title":"53450021","release":"8-3fd798b0","backend":"kvm","method":"unattended","stage":"picture","outcome":"running","seconds":46.2,"first_picture":1.5,"scenes":17,"pictures":2}
-],"schema":1}
+]}
